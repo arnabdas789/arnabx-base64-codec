@@ -1,7 +1,7 @@
-# arnabx-base64-codec — Deep AST & Security Audit (Pass #1)
+# arnabx-base64-codec — Deep AST & Security Audit (Pass #2)
 
-- **Last Verified:** `2027-01-02 14:01:14 IST`
-- **Total Files:** `6` | **Total Lines:** `33`
+- **Last Verified:** `2027-01-02 14:03:17 IST`
+- **Total Files:** `8` | **Total Lines:** `51`
 - **Python AST Functions/Classes:** `0` | **JS Functions:** `0`
 - **Security Sink Warnings:** `0`
-- **Merkle Seal:** `CDC5C137FFC26C19`
+- **Merkle Seal:** `832DCA79A247DBDC`
